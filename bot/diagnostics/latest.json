@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-11-30T04:22:31.676Z",
+  "retrievedAt": "2026-11-30T05:44:20.699Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -16,14 +16,14 @@
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-11-30T04:22:29.872Z",
+    "startedAt": "2026-11-30T05:44:18.452Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
       "callsCount": 2,
       "successCount": 0,
       "failureCount": 0,
-      "lastCheck": "2026-11-30T04:22:30.521Z",
+      "lastCheck": "2026-11-30T05:44:19.053Z",
       "lastError": null,
       "cachedFeeds": 0
     },
@@ -31,10 +31,10 @@
       "configured": true,
       "connected": true,
       "subscriptions": 2,
-      "lastCheck": "2026-11-30T04:22:30.960Z",
-      "lastSlot": 475625813,
+      "lastCheck": null,
+      "lastSlot": null,
       "lastError": null,
-      "transactionsSeen": 2,
+      "transactionsSeen": 0,
       "swapsDecoded": 0,
       "reconnects": 0,
       "rpc429Retries": 0,
