@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-06T00:33:06.369Z",
+  "retrievedAt": "2026-12-06T01:53:55.911Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -16,7 +16,7 @@
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-12-06T00:33:01.902Z",
+    "startedAt": "2026-12-06T01:53:53.300Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
@@ -36,7 +36,7 @@
       "lastError": "Erreur WebSocket Helius",
       "transactionsSeen": 0,
       "swapsDecoded": 0,
-      "reconnects": 2,
+      "reconnects": 1,
       "rpc429Retries": 0,
       "droppedQueuedTransactions": 0
     },
