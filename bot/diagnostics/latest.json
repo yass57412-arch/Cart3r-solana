@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-16T03:14:56.068Z",
+  "retrievedAt": "2026-12-16T04:00:12.403Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -16,7 +16,7 @@
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-12-16T03:14:51.280Z",
+    "startedAt": "2026-12-16T04:00:07.517Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
