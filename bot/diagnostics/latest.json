@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-24T06:00:46.587Z",
+  "retrievedAt": "2026-12-24T08:08:56.203Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -8,7 +8,7 @@
     "running": true,
     "mode": "TEST",
     "realTrading": false,
-    "scanner": "CONNECTING",
+    "scanner": "LIVE",
     "poolsFound": 0,
     "catalogPools": 0,
     "eligiblePools": 0,
@@ -16,21 +16,21 @@
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-12-24T06:00:46.032Z",
+    "startedAt": "2026-12-24T08:08:55.396Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
-      "callsCount": 0,
+      "callsCount": 2,
       "successCount": 0,
       "failureCount": 0,
-      "lastCheck": null,
+      "lastCheck": "2026-12-24T08:08:55.992Z",
       "lastError": null,
       "cachedFeeds": 0
     },
     "helius": {
       "configured": true,
-      "connected": false,
-      "subscriptions": 0,
+      "connected": true,
+      "subscriptions": 2,
       "lastCheck": null,
       "lastSlot": null,
       "lastError": null,
