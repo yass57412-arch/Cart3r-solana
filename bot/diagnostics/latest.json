@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-30T07:25:10.519Z",
+  "retrievedAt": "2026-12-30T21:36:38.830Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -9,33 +9,33 @@
     "mode": "TEST",
     "realTrading": false,
     "scanner": "LIVE",
-    "poolsFound": 0,
-    "catalogPools": 0,
+    "poolsFound": 1,
+    "catalogPools": 1,
     "eligiblePools": 0,
-    "lastUpdate": null,
+    "lastUpdate": "2026-12-30T21:36:37.966Z",
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-12-30T07:25:08.967Z",
+    "startedAt": "2026-12-30T21:36:37.254Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
       "callsCount": 2,
-      "successCount": 0,
+      "successCount": 1,
       "failureCount": 0,
-      "lastCheck": "2026-12-30T07:25:09.568Z",
+      "lastCheck": "2026-12-30T21:36:37.966Z",
       "lastError": null,
-      "cachedFeeds": 0
+      "cachedFeeds": 1
     },
     "helius": {
       "configured": true,
       "connected": true,
       "subscriptions": 2,
-      "lastCheck": "2026-12-30T07:25:10.273Z",
-      "lastSlot": 487710076,
+      "lastCheck": "2026-12-30T21:36:38.358Z",
+      "lastSlot": 487946289,
       "lastError": null,
-      "transactionsSeen": 1,
-      "swapsDecoded": 0,
+      "transactionsSeen": 3,
+      "swapsDecoded": 1,
       "reconnects": 0,
       "rpc429Retries": 0,
       "droppedQueuedTransactions": 0
@@ -68,8 +68,47 @@
       "realTrading": false
     }
   },
-  "count": 0,
+  "count": 1,
   "eligibleCount": 0,
   "liquidityVerifiedCount": 0,
-  "pools": []
+  "pools": [
+    {
+      "mint": "EKdZwq72iioKEAsNJMpdV8k6FWu953YNtjBJGLuySKFw",
+      "poolAddress": "HqrkXMYZRC1dkrBe98AS4YPAbRM5jKx3Q2KjuS8UnFnL",
+      "name": "Token EKdZwq…SKFw",
+      "symbol": "EKDZW",
+      "dex": "DEX Solana",
+      "liquidityVerified": false,
+      "liquiditySol": null,
+      "estimatedLiquiditySol": null,
+      "quoteReserveSol": null,
+      "quoteLiquidity": null,
+      "quoteMint": "So11111111111111111111111111111111111111112",
+      "volumeSol": 0.006913,
+      "volumeUsd": null,
+      "activityCount": 1,
+      "buyCount": 1,
+      "sellCount": 0,
+      "buyersCount": 1,
+      "buyPressure": 100,
+      "buyPressureByVolume": 100,
+      "buyVolumeSol": 0.006913,
+      "sellVolumeSol": 0,
+      "score": 0,
+      "eligible": false,
+      "checkedAt": null,
+      "securityChecked": false,
+      "securityRisks": [],
+      "risks": [
+        "Analyse en cours"
+      ],
+      "quotes": {
+        "buyOk": false,
+        "sellOk": false,
+        "roundTripLossPct": null,
+        "error": null,
+        "quoteLadder": []
+      }
+    }
+  ]
 }
