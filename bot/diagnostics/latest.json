@@ -1,5 +1,5 @@
 {
-  "retrievedAt": "2026-12-31T01:56:07.091Z",
+  "retrievedAt": "2026-12-31T09:04:45.550Z",
   "source": {
     "status": "/status",
     "pools": "/pools"
@@ -9,33 +9,33 @@
     "mode": "TEST",
     "realTrading": false,
     "scanner": "LIVE",
-    "poolsFound": 1,
-    "catalogPools": 1,
+    "poolsFound": 0,
+    "catalogPools": 0,
     "eligiblePools": 0,
-    "lastUpdate": "2026-12-31T01:56:06.258Z",
+    "lastUpdate": null,
     "lastError": null,
     "scanning": false,
     "nextScanInSeconds": 45,
-    "startedAt": "2026-12-31T01:56:05.366Z",
+    "startedAt": "2026-12-31T09:04:43.689Z",
     "discovery": {
       "provider": "HELIUS_LOGS_WEBSOCKET",
       "feeds": 2,
       "callsCount": 2,
-      "successCount": 1,
+      "successCount": 0,
       "failureCount": 0,
-      "lastCheck": "2026-12-31T01:56:06.258Z",
+      "lastCheck": "2026-12-31T09:04:44.191Z",
       "lastError": null,
-      "cachedFeeds": 1
+      "cachedFeeds": 0
     },
     "helius": {
       "configured": true,
       "connected": true,
       "subscriptions": 2,
-      "lastCheck": "2026-12-31T01:56:06.176Z",
-      "lastSlot": 488018198,
+      "lastCheck": "2026-12-31T09:04:45.393Z",
+      "lastSlot": 488137192,
       "lastError": null,
-      "transactionsSeen": 2,
-      "swapsDecoded": 1,
+      "transactionsSeen": 1,
+      "swapsDecoded": 0,
       "reconnects": 0,
       "rpc429Retries": 0,
       "droppedQueuedTransactions": 0
@@ -68,85 +68,8 @@
       "realTrading": false
     }
   },
-  "count": 2,
+  "count": 0,
   "eligibleCount": 0,
   "liquidityVerifiedCount": 0,
-  "pools": [
-    {
-      "mint": "CGGTdKcM2Cr8kR9FZTdGn5V8wiyHrcJXpwZ7Uqmmi5EW",
-      "poolAddress": "6Hiq9YXVRGA1x4psJq5Gxbdv1PGdqQQ6Qc486KFjVCZE",
-      "name": "Solis",
-      "symbol": "Solis",
-      "dex": "DEX Solana",
-      "liquidityVerified": false,
-      "liquiditySol": null,
-      "estimatedLiquiditySol": null,
-      "quoteReserveSol": null,
-      "quoteLiquidity": null,
-      "quoteMint": "So11111111111111111111111111111111111111112",
-      "volumeSol": 0.01101,
-      "volumeUsd": null,
-      "activityCount": 1,
-      "buyCount": 1,
-      "sellCount": 0,
-      "buyersCount": 1,
-      "buyPressure": 100,
-      "buyPressureByVolume": 100,
-      "buyVolumeSol": 0.01101,
-      "sellVolumeSol": 0,
-      "score": 0,
-      "eligible": false,
-      "checkedAt": null,
-      "securityChecked": false,
-      "securityRisks": [],
-      "risks": [
-        "Analyse en cours"
-      ],
-      "quotes": {
-        "buyOk": false,
-        "sellOk": false,
-        "roundTripLossPct": null,
-        "error": null,
-        "quoteLadder": []
-      }
-    },
-    {
-      "mint": "F82FiXMAq1xdQcvTexxc63f1727RBUCaYNihf6GBXhmE",
-      "poolAddress": null,
-      "name": "Token F82FiX…XhmE",
-      "symbol": "F82FI",
-      "dex": "DEX Solana",
-      "liquidityVerified": false,
-      "liquiditySol": null,
-      "estimatedLiquiditySol": null,
-      "quoteReserveSol": null,
-      "quoteLiquidity": null,
-      "quoteMint": null,
-      "volumeSol": 0.001035,
-      "volumeUsd": null,
-      "activityCount": 1,
-      "buyCount": 1,
-      "sellCount": 0,
-      "buyersCount": 1,
-      "buyPressure": 100,
-      "buyPressureByVolume": 100,
-      "buyVolumeSol": 0.001035,
-      "sellVolumeSol": 0,
-      "score": 0,
-      "eligible": false,
-      "checkedAt": null,
-      "securityChecked": false,
-      "securityRisks": [],
-      "risks": [
-        "Analyse en cours"
-      ],
-      "quotes": {
-        "buyOk": false,
-        "sellOk": false,
-        "roundTripLossPct": null,
-        "error": null,
-        "quoteLadder": []
-      }
-    }
-  ]
+  "pools": []
 }
